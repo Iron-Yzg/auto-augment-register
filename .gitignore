@@ -1,0 +1,31 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Node modules (if using build tools)
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package files
+*.zip
+*.crx
+*.pem
+.cunzhi-memory/
+.spec-workflow/
+# AURA-X-MCP(context7-mcp+寸止) 协议.md

@@ -1,0 +1,28 @@
+{
+  "name": "auto-augment-register",
+  "version": "1.0.0",
+  "description": "Chrome extension for auto-registering Augment accounts",
+  "author": "",
+  "license": "MIT",
+  "keywords": [
+    "chrome-extension",
+    "automation",
+    "augment",
+    "auto-register"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "scripts": {
+    "icons": "node generate-icons.js",
+    "test": "./test.sh",
+    "build": "echo 'No build required - pure vanilla JS'",
+    "package": "zip -r auto-augment-register.zip . -x '*.git*' -x 'node_modules/*' -x 'TEST.md' -x 'DELIVERY.md' -x '.DS_Store'",
+    "clean": "rm -f auto-augment-register.zip"
+  },
+  "devDependencies": {
+    "canvas": "^2.11.2"
+  }
+}
+
